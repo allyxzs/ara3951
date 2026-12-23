@@ -1,0 +1,10 @@
+name: ara3951
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Recurring Bill Scenarios — local scenario simulator for subscriptions & recurring bills with side-by-side comparison and charts (ARA 3951, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3951:
+    main: src/main.cr
